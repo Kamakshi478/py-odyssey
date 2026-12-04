@@ -14,8 +14,8 @@
   - Support better decisions: Give helpful predictions, recommendations, and insights across areas like health, finance, and science.
 
 ## Key Characteristics of AI 
-• Learns from data: Improves over time by studying examples and feedback rather than relying only on fixed code.
-• Recognizes patterns: Spots trends in text, images, sound, and numbers.
-• Makes predictions or decisions: Uses what it learned to classify inputs, suggest next steps, or take action.
-• Adapts to new inputs: Handles fresh examples—like a new photo or question—based on past training.
-• Works fast and continuously: Processes large volumes of information around the clock with consistent speed.
+  - Learns from data: Improves over time by studying examples and feedback rather than relying only on fixed code.
+  - Recognizes patterns: Spots trends in text, images, sound, and numbers.
+  - Makes predictions or decisions: Uses what it learned to classify inputs, suggest next steps, or take action.
+  - Adapts to new inputs: Handles fresh examples—like a new photo or question—based on past training.
+  - Works fast and continuously: Processes large volumes of information around the clock with consistent speed.
