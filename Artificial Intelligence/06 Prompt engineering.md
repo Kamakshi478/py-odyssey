@@ -25,15 +25,28 @@ Feature	Zero-Shot Prompting	Few-Shot Prompting
 
 ## Practical Examples
 ### Zero-Shot Example:
+
 Classify the sentiment of the following customer review as Positive, Neutral, or Negative.
+
 Review: "The delivery arrived two days early, though the outer box was slightly dented."
+
 Sentiment:
 
 ### Few-Shot Example:
+
 Extract the product name and issue type as JSON.
+
+
 Review: "My AeroBuds won't hold a charge past 20 minutes."
+
 Output: {"product": "AeroBuds", "issue": "battery"}
+
+
 Review: "The screen on my NovaTab flickers whenever I open the camera."
+
 Output: {"product": "NovaTab", "issue": "display"}
+
+
 Review: "The zipper on the TrailPack jammed on my first hike."
+
 Output:
