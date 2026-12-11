@@ -21,3 +21,26 @@ GitHub offers several tiers depending on your needs:
   - Copilot Free. Gives individual developers limited monthly completions and chat requests at no cost.
   - Copilot Pro. A paid individual subscription offering unlimited completions, access to advanced models, and higher agent usage (also free for verified students, teachers, and popular open-source maintainers).
   - Copilot Business & Enterprise. Paid plans for teams and organizations that add centralized policy management, IP indemnity, and deep indexing of private company repositories.
+
+
+## Perplexity 
+  - Perplexity AI is an AI-powered answer engine that combines real-time web search with Large Language Models (LLMs) to deliver direct, cited answers. Unlike traditional search engines that give you a list of links, or standard chatbots that rely mostly on static training data, Perplexity searches the live internet for every query and backs up every claim with clickable sources.
+### How Perplexity Works Under the Hood
+  - Perplexity operates on a Retrieval-Augmented Generation (RAG) workflow and is model-agnostic, meaning it lets you switch between top AI models from OpenAI, Anthropic (Claude), Google (Gemini), and its own in-house Sonar models. When you ask a question, it runs through four steps:
+  - Query understanding. It analyzes your prompt and asks clarifying follow-up questions if your intent is broad or ambiguous.
+  - Real-time web search. It queries the live web, academic papers, news outlets, or specific domains to gather current facts.
+  - Relevance ranking. It filters out low-quality pages and ranks the most reliable sources.
+  - Synthesis and citation. An LLM summarizes the retrieved information into a conversational response with numbered inline footnotes linking directly to the original sources.
+
+### Core Features You Can Use 
+  - Pro Search. An advanced search mode that breaks complex questions into multiple sub-queries, reads dozens of web pages, and synthesizes a thorough, structured answer.
+  - Deep Research. Acts like an autonomous research analyst—spending several minutes iteratively searching, cross-checking conflicting claims, and compiling comprehensive, report-style documents.
+  - Perplexity Computer. An agentic workspace that breaks high-level projects into sub-tasks, routes each task to the best-suited AI model, and executes multi-step workflows (such as building spreadsheets, dashboards, or mini web apps) in the background.
+  - Comet Browser. Perplexity's dedicated Chromium-based AI web browser featuring a built-in sidebar assistant that can summarize open tabs, compare pages, and automate web tasks.
+  - Spaces & File Analysis. Lets you upload PDFs, CSVs, and documents into organized project hubs so Perplexity can search across both your private files and the live web.
+
+### Pricing & Access 
+  - Free ($0/month). Includes unlimited basic cited searches, the Comet browser, and limited daily access to Pro Search and Deep Research.
+  - Pro ($20/month, or ~$17/month billed annually). Unlocks unlimited Pro Searches, higher Deep Research limits, model switching (GPT, Claude, Gemini), file uploads, and expanded Perplexity Computer access.
+  - Max ($200/month). Built for heavy research and agentic workloads with maximum Perplexity Computer credits, frontier models, and priority access to new features.
+  - Education & Enterprise Plans. Discounted Education Pro plans ($10/month) for verified students/educators, and Enterprise plans ($40+/seat/month) with team data privacy and single sign-on
