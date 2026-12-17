@@ -34,3 +34,26 @@
   - Department Validation: Verifies selection against approved college departments.
   - Password Policy: Requires at least 6 characters containing both letters and numbers.
   - Forgot Password: Allows students to reset their password securely by verifying their registered Gmail and Student ID.
+###  Lost & Found Management Module (Backend/items.py)
+  - Post Item: Authenticated students can report a Lost or Found item with item name, campus location, description, and a validated 10-digit mobile number.
+  - Search & Filter: Real-time filtering by status (All, Lost, Found) and keyword search by item name or location.
+  - Direct Contact & Resolution: Each item card includes Call Now (tel:) and WhatsApp (https://wa.me) buttons, plus a Mark Resolved button to remove claimed items.
+## Testing & Validation Summary
+  - Unregistered Login Redirect: Entered a non-existent Gmail and password on the login page -> System automatically redirected to the Student Registration page (Passed).
+  - Alphanumeric Student ID Validation: Entered special characters (e.g., 24CS@1) during registration -> System blocked submission and displayed an alphanumeric error message (Passed).
+  - Gmail Domain Verification: Entered a non-Gmail address (e.g., student@yahoo.com) -> System rejected the input and enforced @gmail.com (Passed).
+  - Password Policy Verification: Entered a weak password (12345) -> System blocked registration and required 6+ alphanumeric characters with letters and numbers (Passed).
+  - Valid Student Registration: Submitted valid student details -> Account saved cleanly into users.json and redirected to the Login page (Passed).
+  - Forgot Password Flow: Entered registered Gmail, matching Student ID, and a valid new password -> Password updated in users.json and redirected to Login (Passed).
+  - 10-Digit Phone Validation: Entered an incomplete mobile number while posting an item -> System blocked the post until a valid 10-digit number was provided (Passed).
+  - Search, Filter & Resolution: Posted Lost and Found items, searched by keyword, filtered by status, and clicked Mark Resolved -> Items filtered accurately and removed cleanly from items.json (Passed).
+  - One-Click Call & WhatsApp Links: Clicked Call Now and WhatsApp buttons on an item card -> Opened the phone dialer and pre-filled WhatsApp chat with the poster's number (Passed).
+##  Limitations & Future Scope
+  - Current Limitation: On Streamlit Community Cloud's free tier, local JSON files (users.json and items.json) reset whenever the container restarts after inactivity.
+  - Future Enhancements:
+  - 1. Cloud Database Integration: Migrate JSON storage to Firebase, Supabase, or Google Sheets for permanent data persistence.
+  - 2. Image Uploads: Allow students to upload photos of lost and found belongings.
+  - 3. Automated Notifications: Send email alerts when a newly posted Found item matches a user's Lost item keywords.
+## Conclusion 
+  - The College Lost & Found Portal successfully demonstrates how a pure Python stack can solve an everyday campus problem.
+  - By combining strict backend input validation, modular code design, one-click mobile communication, and cloud deployment on Streamlit Community Cloud, the platform provides students with an accessible, fast, and reliable way to recover lost belongings.
